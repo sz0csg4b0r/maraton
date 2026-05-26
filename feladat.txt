@@ -1,0 +1,6 @@
+01. Olvasd be a fájl tartalmát, tárold el egy listába
+02. Hány eredmény található a listában?
+03. Hány kenyai és hány etióp versenyző adata van a listában  (a fájlban ellenőrizd az országok írásmódját a feltételhez)
+04. Állapítsd meg hogy az eredmények közül hány % női eredmény és hány százalék férfi eredmény  (a fájlban ellenőrizd a nemek pontos írásmódját a feltételhez)
+05. Melyik futó tartja a világrekordot
+06. Írd ki a legjobb női időt óra perc másodperc formátumban és hogy ki érte el.
