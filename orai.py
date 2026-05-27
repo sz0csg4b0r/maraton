@@ -15,7 +15,7 @@ for sor in beolvasas:
 
 print('2. feladat')
 print(f'A listában {len(maraton)} eredmény található')
-
+print()
 kenyaDb = 0
 etiopDb = 0
 
@@ -24,10 +24,9 @@ for futo in maraton:
         kenyaDb += 1
     elif futo[2]=="Etiópia":
         etiopDb +=1 
-
+print('3. feladat:')
 print(f'A listában {etiopDb} fő etióp {kenyaDb} fő kenyai futó található.')
-
-
+print()
 
 nokDb = 0
 for futo in maraton:
@@ -36,4 +35,39 @@ for futo in maraton:
 
 ferfiDb = len(maraton) - nokDb
 #print(ferfiDb)
-print(f'A futók {nokDb/len(maraton)*100} nő és {ferfiDb/len(maraton)} % férfi')
+print('4. feladat:')
+#print(f'A futók {nokDb/len(maraton)*100} nő és {ferfiDb/len(maraton)*100} % férfi')
+#print(f'A futók {nokDb/len(maraton)*100:.2f} nő és {ferfiDb/len(maraton)*100:.2f} % férfi')
+print(f'A futók {nokDb/len(maraton):.1%} nő és {ferfiDb/len(maraton):.1%} férfi')
+print()
+
+
+#minIdo = maraton[0][4]
+minIdo = 99999
+minNev = ""
+
+for futo in maraton:
+    if futo[4]<minIdo:
+        minIdo=futo[4]
+        minNev=futo[1]
+
+print('5. feladat:')
+print(f'A leggyorsabb futó a maratoni távon {minNev}')
+
+#minIdo = maraton[0][4]
+minIdo = 99999
+minNev = ""
+
+for futo in maraton:
+    if futo[3]=="nő":
+        if futo[4]<minIdo:
+            minIdo=futo[4]
+            minNev=futo[1]
+
+print('6. feladat:')
+
+ora = minIdo // (60 * 60)
+perc = (minIdo % 3600 ) // 60
+mp = (minIdo % 3600 ) % 60
+
+print(f'A leggyorsabb női futó a maratoni távon {minNev} ideje: {ora} óra {perc} perc {mp} másodperc')
