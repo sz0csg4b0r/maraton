@@ -71,3 +71,29 @@ perc = (minIdo % 3600 ) // 60
 mp = (minIdo % 3600 ) % 60
 
 print(f'A leggyorsabb női futó a maratoni távon {minNev} ideje: {ora} óra {perc} perc {mp} másodperc')
+
+#K betűvel kezdődik
+for futo in maraton:
+    if futo[1].startswith('K'):
+        print(futo[1])
+
+# 'to'
+for futo in maraton:
+    if futo[1].endswith('to'):
+        print(futo[1])
+
+
+
+maxeBetuDb = 0
+maxeBetuNev = ''
+
+for futo in maraton:
+    eBetuDb = 0
+    for betu in futo[1]:
+        if betu == 'e' or betu == 'E':
+            eBetuDb += 1
+    if eBetuDb>maxeBetuDb:
+        maxeBetuDb = eBetuDb
+        maxeBetuNev = futo[1]
+
+print(maxeBetuNev, maxeBetuDb)
